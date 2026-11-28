@@ -1,0 +1,2 @@
+gdelt==0.1.14
+kafka-python==2.2.15

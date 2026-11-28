@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pipeline runtime files
+state/
+checkpoints/
+logs/
+spark-warehouse/
+metastore_db/
+derby.log
